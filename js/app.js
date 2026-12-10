@@ -41,7 +41,8 @@ function renderGrid(posts, targetId, featuredOnly = false) {
   const target = document.getElementById(targetId);
   if (!target) return;
   const filtered = featuredOnly ? posts.filter(post => post.featured) : posts;
-  target.innerHTML = filtered.map(post => renderPostCard(post, featuredOnly ? 3 : 2)).join("") ||
+  const sorted = [...filtered].sort((a, b) => b.date.localeCompare(a.date));
+  target.innerHTML = sorted.map(post => renderPostCard(post, featuredOnly ? 3 : 2)).join("") ||
     '<p>No posts published yet. Check back for the next story.</p>';
 }
 
