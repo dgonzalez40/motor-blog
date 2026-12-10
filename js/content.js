@@ -14,8 +14,8 @@ const tripPosts = [
   date: "2026-01-12",
   location: "Hollywood to Oxnard, CA",
   summary: "A 100+ bike group ride with Beach Side Moto from Hollywood through Beverly Hills and Glendale, down PCH, and capped off with BBQ in Oxnard.",
-  cover: "assets/trips/bsm-group-ride-hollywood-oxnard-cover.jpg",
-  coverAlt: "Large group of motorcycles gathered in a parking lot before the Beach Side Moto group ride",
+  cover: "assets/trips/perfect-weekend-bikes-brews-bbq-cover.jpg",
+  coverAlt: "Motorcycles parked along a tree-lined street as riders gather for the Beach Side Moto ride",
   tags: ["Group Ride", "PCH", "Brewery Stop"],
   details: {
     bike: "Your Motorcycle Model",
@@ -23,7 +23,7 @@ const tripPosts = [
     duration: "1 day"
   },
   media: [
-    { type: "image", src: "assets/trips/bsm-group-ride-hollywood-oxnard-cover.jpg", alt: "Large group of motorcycles gathered for the Beach Side Moto ride" }
+    { type: "image", src: "assets/trips/perfect-weekend-bikes-brews-bbq-cover.jpg", alt: "Motorcycles parked along a tree-lined street as riders gather for the Beach Side Moto ride" }
   ],
   sections: [
     {
@@ -65,7 +65,7 @@ const tripPosts = [
       "distance": "Not recorded",
       "duration": "3 days"
     },
-    "media": [],
+    "media": [{ "type": "image", "src": "assets/trips/big-bear-lake-weekend-cover.jpg", "alt": "Riders lined up on their motorcycles beside Big Bear Lake, with pine trees and mountains behind them" }],
     "sections": [
       {
         "heading": "Route Overview",
@@ -102,7 +102,7 @@ const tripPosts = [
       "distance": "Not recorded",
       "duration": "1 day"
     },
-    "media": [],
+    "media": [{ "type": "image", "src": "assets/trips/goldwing-service-day-cover.jpg", "alt": "A man standing beside a Honda Goldwing outside the motorcycle service workshop" }],
     "sections": [
       {
         "heading": "Route Overview",
