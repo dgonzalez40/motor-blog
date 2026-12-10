@@ -43,7 +43,81 @@ const tripPosts = [
       text: "We closed out the day at It's in the Sauce BBQ in Oxnard, a first-time stop that did not disappoint. Days like this aren't really about the miles — they're about the community, the friends along for the ride, and the food waiting at the end of it."
     }
   ]
-}
+},
+  {
+    "id": "big-bear-lake-weekend-2026",
+    "type": "trip",
+    "featured": false,
+    "title": "A Cold-Weather Weekend Ride to Big Bear Lake",
+    "date": "2026-01-21",
+    "location": "Ventura County to Big Bear Lake, CA",
+    "summary": "A three-day getaway with The Gallos brought mountain roads, near-freezing weather, an Apple Valley food stop, and a reminder to expect the unexpected.",
+    "cover": "assets/trips/big-bear-lake-weekend-cover.jpg",
+    "tags": [
+      "mountain-roads",
+      "cold-weather",
+      "california",
+      "group-ride",
+      "weekend-trip"
+    ],
+    "details": {
+      "bike": "Not recorded in my notes",
+      "distance": "Not recorded",
+      "duration": "3 days"
+    },
+    "media": [],
+    "sections": [
+      {
+        "heading": "Route Overview",
+        "text": "I started out from Ventura County on Saturday morning and met two fellow riders in Thousand Oaks before heading to Valencia. From there, we followed winding roads toward Big Bear Lake, passing through Crestline, Blue Jay, and Skyforest. Our group, The Gallos, brought together 12 people and eight motorcycles for the weekend.\n\nOn Sunday, we took a shorter ride to Apple Valley and found a Mexican restaurant called Chil a Kiles. On Monday, my girlfriend and I planned a detour toward Lake Arrowhead on the way home. We also tried to take Route 2 through Wrightwood, but some sections were closed after the recent heavy rains."
+      },
+      {
+        "heading": "Ride Notes",
+        "text": "The mountain scenery made the cold ride worthwhile. Once we arrived in Big Bear, we settled into our Airbnb and climbed into the hot tub despite the near-freezing weather. Between the rides and the time together at the house, there was plenty to enjoy.\n\nThe return journey had a more serious interruption: another rider hit a rock, bending the rim and puncturing the tire. Thankfully, the rider kept control, and the motorcycle was loaded into a van for the rest of the trip. It was a reminder that a great weekend can still include an unexpected problem."
+      },
+      {
+        "heading": "What I Learned",
+        "text": "I tend to think of myself as a lone wolf, but joining The Gallos made this trip special. The back roads took me somewhere I probably would not have visited otherwise, and sharing the house gave us time to enjoy the company as much as the riding.\n\nCold weather, road closures, and a damaged wheel all became part of the story. For future mountain rides, I want to leave room for route changes and keep the possibility of road debris in mind. The best part of this weekend was having a group that stayed relaxed and made the most of it."
+      }
+    ]
+  },
+  {
+    "id": "goldwing-service-day-2026",
+    "type": "trip",
+    "featured": false,
+    "title": "Goldwing Service and a Day Out",
+    "date": "2026-02-12",
+    "location": "Moorpark, Simi Valley, and Ventura, CA",
+    "summary": "A service appointment for my used Goldwing turned into a spontaneous day of coffee, a teaching zoo, barbecue, and motorcycles in downtown Ventura.",
+    "cover": "assets/trips/goldwing-service-day-cover.jpg",
+    "tags": [
+      "honda-goldwing",
+      "motorcycle-maintenance",
+      "california",
+      "day-out",
+      "two-up"
+    ],
+    "details": {
+      "bike": "Honda Goldwing",
+      "distance": "Not recorded",
+      "duration": "1 day"
+    },
+    "media": [],
+    "sections": [
+      {
+        "heading": "Route Overview",
+        "text": "I bought my Goldwing used in October 2025. The previous owner had taken it to TriCounty Powersports in Moorpark, so I booked it there for an oil change and final drive oil change. I also asked for a new air filter and spark plugs. A coworker had encouraged me to write about the maintenance side of motorcycling, and this felt like a good place to start.\n\nMy girlfriend came along for the 8:15 a.m. appointment. While the motorcycle was being serviced, we used rideshares to explore Simi Valley and Moorpark. Once we picked it up, we went for barbecue and finished the day in downtown Ventura, where Chopperfest had brought plenty of motorcycles into town."
+      },
+      {
+        "heading": "Ride Notes",
+        "text": "Our first stop after dropping off the bike was Meera’s Coffee in Simi Valley Town Center. I ordered a Spanish latte with 2% milk, and my girlfriend had a rose latte. Over coffee, we talked about a future Getty visit and discovered that America’s Teaching Zoo at Moorpark College was open on weekends. We decided to go.\n\nThe zoo was small, but I liked seeing a place where students could learn through hands-on animal care and facility work. Later, we returned to TriCounty to collect the Goldwing. The oil, final drive oil, spark plugs, and air filter had all been taken care of, and the total was $870.\n\nBy then, we were ready to eat. At Green Acres in Simi Valley, I had a tri-tip sandwich and my girlfriend chose a tri-tip Philly. We enjoyed the food, although the barbecue sauce was a little sweet for our taste. Back in downtown Ventura, the parking lots were busy with Chopperfest visitors, but we found a spot and kept exploring. We even walked to Best Buy and talked about future events."
+      },
+      {
+        "heading": "What I Learned",
+        "text": "For me, this service was about peace of mind after buying a used motorcycle. Watching videos of the Goldwing air filter replacement made me appreciate how involved the job could be, so I chose to have the shop handle it alongside the other work. I had budgeted for the appointment, but $870 was still a reminder of the costs that come with this hobby.\n\nThe day also reminded me that I do not always need a detailed plan. A necessary service appointment became a chance to try a coffee shop, visit a teaching zoo, eat barbecue, and spend time with my girlfriend. Leaving the rest of the day open worked out well."
+      }
+    ]
+  }
 ];
 
 const techPosts = [
